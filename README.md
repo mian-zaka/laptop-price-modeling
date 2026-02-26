@@ -14,12 +14,30 @@ This project demonstrates a complete data science workflow for predicting laptop
 - Seaborn
 - Scikit-learn
 
-## Instructions
+## How to Run
 
-1. Clone the repository.
-2. Install required libraries using `pip install -r requirements.txt`
-3. Open `laptopData.ipynb` in Jupyter Notebook.
-4. Run all cells sequentially to reproduce results.
+1. **Clone the repository**  
+    ```bash
+    git clone https://github.com/mian-zaka/laptop-price-modeling.git
+    cd laptop-price-modeling
+    ```
+
+2. **Create a virtual environment** (optional)
+    ```bash
+    python -m venv venv
+    ```
+    Activate the virtual environment:
+    - **Windows:** `venv\Scripts\activate`
+
+3. **Install required libraries**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4. **Open Jupyter Notebook**
+    ```bash
+    jupyter notebook
+    ```
 
 ## Highlights
 
